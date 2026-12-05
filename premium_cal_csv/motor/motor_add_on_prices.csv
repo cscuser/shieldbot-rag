@@ -1,0 +1,6 @@
+﻿add_on,price_type,price_value,unit,original_text
+Windscreen Cover,amount_lkr,4500.0,per year,"LKR 4,500 per year"
+Roadside Assistance,amount_lkr,3000.0,per year,"LKR 3,000 per year"
+NCB Protector,percent_of_base_premium,10.0,of the base premium,10% of the base premium
+Personal Accident,amount_lkr,1200.0,per seat per year,"LKR 1,200 per seat per year"
+Hiring Endorsement,percent_of_base_premium,25.0,of the base premium,25% of the base premium

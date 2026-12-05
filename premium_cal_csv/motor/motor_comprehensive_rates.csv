@@ -1,0 +1,21 @@
+﻿vehicle_type,band,band_min_lkr,band_max_lkr,rate_percent,offered,minimum_premium_lkr
+Private car,Up to LKR 5M,0,5000000.0,3.0,yes,25000
+Private car,LKR 5M – 10M,5000000,10000000.0,2.75,yes,25000
+Private car,LKR 10M – 20M,10000000,20000000.0,2.5,yes,25000
+Private car,Above LKR 20M,20000000,,2.25,yes,25000
+SUV / Jeep,Up to LKR 5M,0,5000000.0,3.25,yes,25000
+SUV / Jeep,LKR 5M – 10M,5000000,10000000.0,3.0,yes,25000
+SUV / Jeep,LKR 10M – 20M,10000000,20000000.0,2.75,yes,25000
+SUV / Jeep,Above LKR 20M,20000000,,2.5,yes,25000
+Dual purpose / Van,Up to LKR 5M,0,5000000.0,3.5,yes,25000
+Dual purpose / Van,LKR 5M – 10M,5000000,10000000.0,3.25,yes,25000
+Dual purpose / Van,LKR 10M – 20M,10000000,20000000.0,3.0,yes,25000
+Dual purpose / Van,Above LKR 20M,20000000,,,no,25000
+Motorcycle,Up to LKR 5M,0,5000000.0,4.0,yes,8000
+Motorcycle,LKR 5M – 10M,5000000,10000000.0,3.5,yes,8000
+Motorcycle,LKR 10M – 20M,10000000,20000000.0,,no,8000
+Motorcycle,Above LKR 20M,20000000,,,no,8000
+Three-wheeler (private use),Up to LKR 5M,0,5000000.0,4.5,yes,8000
+Three-wheeler (private use),LKR 5M – 10M,5000000,10000000.0,,no,8000
+Three-wheeler (private use),LKR 10M – 20M,10000000,20000000.0,,no,8000
+Three-wheeler (private use),Above LKR 20M,20000000,,,no,8000

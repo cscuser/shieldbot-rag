@@ -1,0 +1,19 @@
+﻿trip_length,trip_type,days_min,days_max,region,region_key,premium_lkr
+1 – 7 days,single_trip,1.0,7.0,Asia,asia,4800
+1 – 7 days,single_trip,1.0,7.0,Worldwide (excl. USA/Canada),worldwide_excl_usa_canada,7500
+1 – 7 days,single_trip,1.0,7.0,Worldwide (incl. USA/Canada),worldwide_incl_usa_canada,11000
+8 – 15 days,single_trip,8.0,15.0,Asia,asia,7200
+8 – 15 days,single_trip,8.0,15.0,Worldwide (excl. USA/Canada),worldwide_excl_usa_canada,11800
+8 – 15 days,single_trip,8.0,15.0,Worldwide (incl. USA/Canada),worldwide_incl_usa_canada,17500
+16 – 30 days,single_trip,16.0,30.0,Asia,asia,11500
+16 – 30 days,single_trip,16.0,30.0,Worldwide (excl. USA/Canada),worldwide_excl_usa_canada,18900
+16 – 30 days,single_trip,16.0,30.0,Worldwide (incl. USA/Canada),worldwide_incl_usa_canada,27800
+31 – 60 days,single_trip,31.0,60.0,Asia,asia,19800
+31 – 60 days,single_trip,31.0,60.0,Worldwide (excl. USA/Canada),worldwide_excl_usa_canada,32000
+31 – 60 days,single_trip,31.0,60.0,Worldwide (incl. USA/Canada),worldwide_incl_usa_canada,46500
+61 – 90 days,single_trip,61.0,90.0,Asia,asia,26500
+61 – 90 days,single_trip,61.0,90.0,Worldwide (excl. USA/Canada),worldwide_excl_usa_canada,43500
+61 – 90 days,single_trip,61.0,90.0,Worldwide (incl. USA/Canada),worldwide_incl_usa_canada,63000
+Annual multi-trip,annual_multi_trip,,,Asia,asia,38000
+Annual multi-trip,annual_multi_trip,,,Worldwide (excl. USA/Canada),worldwide_excl_usa_canada,62000
+Annual multi-trip,annual_multi_trip,,,Worldwide (incl. USA/Canada),worldwide_incl_usa_canada,89000

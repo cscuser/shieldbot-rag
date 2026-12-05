@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Secrets: API key and passwords
+.env
+
+# Course material (© Noob Dev): never upload
+ceylon_shield_knowledge_base/
+ceylon_shield_knowledge_base.zip
+shieldbot_evaluation_set.csv
+ShieldBot_Commercial_RAG_Project.ipynb
+
+# Files made from the knowledge base
+vector_db/
+csv/
+evaluation_answers.csv
+feedback_log.jsonl
+.env
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.gradio/

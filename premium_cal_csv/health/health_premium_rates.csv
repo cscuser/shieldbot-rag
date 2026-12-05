@@ -1,0 +1,19 @@
+﻿age_band,applies_to,age_min,age_max,plan,annual_premium_lkr
+18 – 30,adult,18.0,30.0,Silver,28000
+18 – 30,adult,18.0,30.0,Gold,46000
+18 – 30,adult,18.0,30.0,Platinum,82000
+31 – 40,adult,31.0,40.0,Silver,34000
+31 – 40,adult,31.0,40.0,Gold,55000
+31 – 40,adult,31.0,40.0,Platinum,98000
+41 – 50,adult,41.0,50.0,Silver,45000
+41 – 50,adult,41.0,50.0,Gold,72000
+41 – 50,adult,41.0,50.0,Platinum,125000
+51 – 60,adult,51.0,60.0,Silver,62000
+51 – 60,adult,51.0,60.0,Gold,98000
+51 – 60,adult,51.0,60.0,Platinum,168000
+61 – 65,adult,61.0,65.0,Silver,85000
+61 – 65,adult,61.0,65.0,Gold,135000
+61 – 65,adult,61.0,65.0,Platinum,230000
+Dependent child (3 months – 21 years),dependent_child,,,Silver,15000
+Dependent child (3 months – 21 years),dependent_child,,,Gold,24000
+Dependent child (3 months – 21 years),dependent_child,,,Platinum,42000

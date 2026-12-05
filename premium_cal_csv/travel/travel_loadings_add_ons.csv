@@ -1,0 +1,4 @@
+﻿rule,effect,value,unit,condition,age_min,age_max
+age_loading,loading,50.0,percent,traveller aged 66 to 75,66.0,75.0
+adventure_add_on,add_on,25.0,percent,Adventure Add-on chosen,,
+family_plan,multiplier,2.5,times_single_adult_premium,2 adults + up to 3 children under 18,,
