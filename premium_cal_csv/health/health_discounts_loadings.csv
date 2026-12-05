@@ -1,4 +1,0 @@
-﻿rule,effect,percent,condition,applies_to
-family_discount,discount,10,3 or more members on the same policy,total premium
-monthly_payment_loading,loading,5,paying monthly instead of yearly,annual premium
-senior_renewal_loading,loading,8,each year of age after 65 (renewal),the 61-65 band premium

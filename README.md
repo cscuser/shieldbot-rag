@@ -110,8 +110,8 @@ shieldbot_evaluation_set.csv
 
 **4. Run the notebooks in order**
 
-1. `01_ingest.ipynb` — builds `vector_db/` and the premium CSVs
-2. `02_chatbot.ipynb` — run from top to bottom. The last cell opens the chat UI at http://127.0.0.1:7860
+1. `1_ingest.ipynb` — builds `vector_db/` and the premium CSVs
+2. `2_chatbot.ipynb` — run from top to bottom. The last cell opens the chat UI at http://127.0.0.1:7860
 
 Log in as `customer` (default behaviour) or `staff` (can also see internal documents).
 

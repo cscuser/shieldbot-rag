@@ -21,7 +21,7 @@ ShieldBot_Commercial_RAG_Project.ipynb
 
 # Files made from the knowledge base
 vector_db/
-csv/
+premium_cal_csv/
 evaluation_answers.csv
 feedback_log.jsonl
 .env
