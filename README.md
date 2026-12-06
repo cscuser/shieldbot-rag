@@ -153,7 +153,7 @@ Not uploaded (see `.gitignore`): `.env`, the knowledge base, the evaluation set,
 
 ## Demo video
 
-🎬 _Coming soon. The link will be added here._
+🎬 [Watch the demo](https://youtu.be/Z-5hRHa3NAA)
 
 It shows a follow-up question that uses memory, the Q01 version trap, and a guardrail refusal (Q16 in customer mode vs staff mode, and Q17).
 
