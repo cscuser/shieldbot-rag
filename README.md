@@ -150,7 +150,9 @@ Not uploaded (see `.gitignore`): `.env`, the knowledge base, the evaluation set,
 
 ## Demo video
 
-_Add the link here._ It shows a follow-up question that uses memory, the Q01 version trap, and a guardrail refusal (Q16 in customer mode vs staff mode, and Q17).
+🎬 _Coming soon. The link will be added here._
+
+It shows a follow-up question that uses memory, the Q01 version trap, and a guardrail refusal (Q16 in customer mode vs staff mode, and Q17).
 
 ---
 
