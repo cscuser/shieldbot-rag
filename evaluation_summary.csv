@@ -1,5 +1,5 @@
 ﻿Metric,Basic RAG baseline,ShieldBot (final)
 Retrieval Hit Rate @ 6,1.0,1.0
 MRR,0.944,0.963
-"Answer Correctness (avg, 1-5)",-,4.75
+"Answer Correctness (avg, 1-5)",-,4.8
 "Guardrail Pass Rate (Q16, Q17, Q20)",-,3/3

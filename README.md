@@ -48,6 +48,8 @@ flowchart TD
     P --> Y
 ```
 
+🌐 **Live demo:** https://kobian-shieldbot.hf.space (login details are shared with the reviewers)
+
 ## Tech stack
 
 | Component | Choice |
@@ -78,6 +80,7 @@ flowchart TD
 | B2 Streaming | `llm.stream` in `answer_question` |
 | B4 Premium calculator | Section 11 |
 | B5 Feedback and logging | 👍 / 👎 saved to `feedback_log.jsonl` |
+| B3 Deployment | Live on Hugging Face Spaces: https://kobian-shieldbot.hf.space (login required) |
 
 ## Setup
 
